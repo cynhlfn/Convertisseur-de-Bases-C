@@ -28,8 +28,8 @@ Le programme vérifie la validité des entrées et effectue les conversions en u
 
 ```bash
 
-git clone
-cd
+git clone https://github.com/cynhlfn/Convertisseur-de-Bases-C.git
+cd Convertisseur-de-Bases-C
 
 ```
 
@@ -94,5 +94,5 @@ la conversion est 11
 
 ## Autrices
 
-Cyndia HALFOUN
-Baya BERBER
+- Cyndia HALFOUN
+- Baya BERBER
